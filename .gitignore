@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.cache/
+.vite/
+.turbo/
+.replit-artifact/
+*.log
+.DS_Store
+.env
+.env.local
+.env.*.local
