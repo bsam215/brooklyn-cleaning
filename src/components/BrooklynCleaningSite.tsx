@@ -356,6 +356,9 @@ export default function BrooklynCleaningSite() {
                 <span className="italic">Reflects</span> Our<br />
                 Dedication.
               </h2>
+              <p data-reveal data-delay="160" className="mt-8 text-lg text-muted-foreground leading-relaxed">
+                At Brooklyn Cleaning Studio, we are dedicated to transforming your space into a pristine sanctuary. We believe that every home is a unique haven for living, working, and relaxation, not merely a property to be serviced. Our commitment to meticulous care and unparalleled attention to detail ensures that the difference in our approach is evident in every corner. We are fully equipped, independently operated, and offer eco-friendly options, all while respecting your privacy with discreet service. Experience the elevated standard of cleanliness and care that defines Brooklyn Cleaning Studio.
+              </p>
               <div data-reveal data-delay="240" className="mt-10 grid grid-cols-2 gap-8">
                 {[
                   { k: "Independently owned", v: "Not a franchise" },
